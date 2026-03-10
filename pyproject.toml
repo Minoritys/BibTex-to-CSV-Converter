@@ -1,0 +1,11 @@
+[project]
+name = "bib-csv"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "bibtexparser",
+    "ipykernel>=6.31.0",
+    "pandas>=2.3.3",
+]
